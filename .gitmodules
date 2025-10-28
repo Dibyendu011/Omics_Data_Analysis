@@ -1,0 +1,30 @@
+[submodule "Spatial_Transcriptomics"]
+	path = Spatial_Transcriptomics
+	url = https://github.com/Dibyendu011/Spatial_Transcriptomics.git
+[submodule "Trajectory_Perturbance_CCC"]
+	path = Trajectory_Perturbance_CCC
+	url = https://github.com/Dibyendu011/Trajectory_Perturbance_CCC.git
+[submodule "Single_Cell_Basics"]
+	path = Single_Cell_Basics
+	url = https://github.com/Dibyendu011/Single_Cell_Basics.git
+[submodule "bulk_RNA_seq"]
+	path = bulk_RNA_seq
+	url = https://github.com/Dibyendu011/bulk_RNA_seq.git
+[submodule "microarray"]
+	path = microarray
+	url = https://github.com/Dibyendu011/microarray.git
+[submodule "bisulfite_seq"]
+	path = bisulfite_seq
+	url = https://github.com/Dibyendu011/bisulfite_seq.git
+[submodule "16s_rRNA_amplicon_seq"]
+	path = 16s_rRNA_amplicon_seq
+	url = https://github.com/Dibyendu011/16s_rRNA_amplicon_seq.git
+[submodule "chip_seq"]
+	path = chip_seq
+	url = https://github.com/Dibyendu011/chip_seq.git
+[submodule "Variant_Calling"]
+	path = Variant_Calling
+	url = https://github.com/Dibyendu011/Variant_Calling.git
+[submodule "short_read_assembly"]
+	path = short_read_assembly
+	url = https://github.com/Dibyendu011/short_read_assembly.git
