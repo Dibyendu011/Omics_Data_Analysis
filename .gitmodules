@@ -28,3 +28,6 @@
 [submodule "short_read_assembly"]
 	path = short_read_assembly
 	url = https://github.com/Dibyendu011/short_read_assembly.git
+[submodule "CITE_seq"]
+	path = CITE_seq
+	url = https://github.com/Dibyendu011/CITE_seq.git
